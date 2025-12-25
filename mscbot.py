@@ -458,8 +458,11 @@ async def scheduled_restart_task():
     # Warning schedule in seconds and labels
     warnings = [
         (28800, "8 HOURS"),  # 8 hours
+        (25200, "7 HOURS"),  # 7 hours
         (21600, "6 HOURS"),  # 6 hours
+        (18000, "5 HOURS"),  # 5 hours
         (14400, "4 HOURS"),  # 4 hours
+        (10800, "3 HOURS"),  # 3 hours
         (7200, "2 HOURS"),   # 2 hours
         (3600, "1 HOUR"),    # 1 hour
         (1800, "30 MINUTES"),
