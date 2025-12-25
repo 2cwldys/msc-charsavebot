@@ -1,0 +1,12 @@
+{
+  "token": "YOUR_DISCORD_BOT_TOKEN_HERE",
+  "requiredRoleId": "YOUR_DISCORD_ROLE_ID_HERE",
+  "notificationChannelId": "YOUR_CHANNEL_ID_HERE",
+  "serverSavePath": "C://Program Files (x86)//Steam//steamapps//common//Half-Life//msc//save",
+  "startServerPath": "C://Program Files (x86)//Steam//steamapps//common//Half-Life//start_msc_server.bat",
+  "backupDestinationPath": "C://xampp//htdocs//content//msc//save",
+  "backupIntervalSeconds": 28800,
+  "restartCheckIntervalSeconds": 60,
+  "autoBackups": true,
+  "autoRestart": true
+}
